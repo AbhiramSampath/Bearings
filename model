@@ -1,0 +1,3 @@
+<script>start("/Users/abhiramsampath/Desktop/Bearings_Web/backend/model/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("bearing_RUL_LSTM.h5","bearing_RUL_LSTM.h5",0,421360,"411 kB",1764498091,"30/11/2025, 15:51:31");</script>
