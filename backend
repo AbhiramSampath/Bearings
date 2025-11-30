@@ -1,0 +1,7 @@
+<script>start("/Users/abhiramsampath/Desktop/Bearings_Web/backend/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("__pycache__","__pycache__",1,96,"96 B",1764499445,"30/11/2025, 16:14:05");</script>
+<script>addRow("model","model",1,96,"96 B",1764499445,"30/11/2025, 16:14:05");</script>
+<script>addRow(".DS_Store",".DS_Store",0,6148,"6.0 kB",1764498153,"30/11/2025, 15:52:33");</script>
+<script>addRow("main.py","main.py",0,1393,"1.4 kB",1764499156,"30/11/2025, 16:09:16");</script>
+<script>addRow("requirements.txt","requirements.txt",0,50,"50 B",1764498032,"30/11/2025, 15:50:32");</script>
